@@ -1,8 +1,5 @@
 <center><h2>Hi 👋, I am Marco Damm</h2></center>
 
-- 🔭 I’m currently working on a new `Website`
-- 🌱 I’m currently learning `Swift`
-
 
 
 <!--
